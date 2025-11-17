@@ -1,0 +1,42 @@
+C:\Users\user\source\repos\DiccionarioSimple\DiccionarioSimple\bin\Debug\net8.0-windows\DiccionarioSimple.exe
+C:\Users\user\source\repos\DiccionarioSimple\DiccionarioSimple\bin\Debug\net8.0-windows\DiccionarioSimple.deps.json
+C:\Users\user\source\repos\DiccionarioSimple\DiccionarioSimple\bin\Debug\net8.0-windows\DiccionarioSimple.runtimeconfig.json
+C:\Users\user\source\repos\DiccionarioSimple\DiccionarioSimple\bin\Debug\net8.0-windows\DiccionarioSimple.dll
+C:\Users\user\source\repos\DiccionarioSimple\DiccionarioSimple\bin\Debug\net8.0-windows\DiccionarioSimple.pdb
+C:\Users\user\source\repos\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\DiccionarioSimple.Form1.resources
+C:\Users\user\source\repos\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\DiccionarioSimple.vbproj.GenerateResource.cache
+C:\Users\user\source\repos\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\DiccionarioSimple.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\DiccionarioSimple.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\DiccionarioSimple.AssemblyInfo.vb
+C:\Users\user\source\repos\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\DiccionarioSimple.vbproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\DiccionarioSimple.dll
+C:\Users\user\source\repos\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\refint\DiccionarioSimple.dll
+C:\Users\user\source\repos\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\DiccionarioSimple.pdb
+C:\Users\user\source\repos\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\DiccionarioSimple.genruntimeconfig.cache
+C:\Users\user\source\repos\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\ref\DiccionarioSimple.dll
+C:\Users\user\source\repos\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\DiccionarioSimple.Resources.resources
+C:\Users\user\source\repos\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\DiccionarioSimple.Form2.resources
+C:\Users\user\source\repos\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\DiccionarioSimple.Form3.resources
+C:\Users\user\source\repos\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\DiccionarioSimple.Form4.resources
+C:\Users\user\source\repos\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\DiccionarioSimple.Form5.resources
+C:\Users\Usuario\source\repos\Diccionario de señas\DiccionarioSimple\DiccionarioSimple\bin\Debug\net8.0-windows\DiccionarioSimple.exe
+C:\Users\Usuario\source\repos\Diccionario de señas\DiccionarioSimple\DiccionarioSimple\bin\Debug\net8.0-windows\DiccionarioSimple.deps.json
+C:\Users\Usuario\source\repos\Diccionario de señas\DiccionarioSimple\DiccionarioSimple\bin\Debug\net8.0-windows\DiccionarioSimple.runtimeconfig.json
+C:\Users\Usuario\source\repos\Diccionario de señas\DiccionarioSimple\DiccionarioSimple\bin\Debug\net8.0-windows\DiccionarioSimple.dll
+C:\Users\Usuario\source\repos\Diccionario de señas\DiccionarioSimple\DiccionarioSimple\bin\Debug\net8.0-windows\DiccionarioSimple.pdb
+C:\Users\Usuario\source\repos\Diccionario de señas\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\DiccionarioSimple.Form1.resources
+C:\Users\Usuario\source\repos\Diccionario de señas\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\DiccionarioSimple.Form2.resources
+C:\Users\Usuario\source\repos\Diccionario de señas\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\DiccionarioSimple.Form3.resources
+C:\Users\Usuario\source\repos\Diccionario de señas\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\DiccionarioSimple.Form4.resources
+C:\Users\Usuario\source\repos\Diccionario de señas\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\DiccionarioSimple.Form5.resources
+C:\Users\Usuario\source\repos\Diccionario de señas\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\DiccionarioSimple.Resources.resources
+C:\Users\Usuario\source\repos\Diccionario de señas\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\DiccionarioSimple.vbproj.GenerateResource.cache
+C:\Users\Usuario\source\repos\Diccionario de señas\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\DiccionarioSimple.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\source\repos\Diccionario de señas\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\DiccionarioSimple.AssemblyInfoInputs.cache
+C:\Users\Usuario\source\repos\Diccionario de señas\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\DiccionarioSimple.AssemblyInfo.vb
+C:\Users\Usuario\source\repos\Diccionario de señas\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\DiccionarioSimple.vbproj.CoreCompileInputs.cache
+C:\Users\Usuario\source\repos\Diccionario de señas\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\DiccionarioSimple.dll
+C:\Users\Usuario\source\repos\Diccionario de señas\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\refint\DiccionarioSimple.dll
+C:\Users\Usuario\source\repos\Diccionario de señas\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\DiccionarioSimple.pdb
+C:\Users\Usuario\source\repos\Diccionario de señas\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\DiccionarioSimple.genruntimeconfig.cache
+C:\Users\Usuario\source\repos\Diccionario de señas\DiccionarioSimple\DiccionarioSimple\obj\Debug\net8.0-windows\ref\DiccionarioSimple.dll
