@@ -1,26 +1,54 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Usuario\\source\\repos\\Diccionario de se\u00F1as\\DiccionarioSimple\\",
+  "WorkspaceRootPath": "C:\\Users\\User\\OneDrive\\Desktop\\Dicccionario de se\u00F1as\\diccionario-de-se-as\\DiccionarioSimple\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5173B0DC-08CF-496A-8A9C-07DF8FC257C0}|DiccionarioSimple\\DiccionarioSimple.vbproj|c:\\users\\usuario\\source\\repos\\diccionario de se\u00F1as\\diccionariosimple\\diccionariosimple\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "AbsoluteMoniker": "D:0:0:{5173B0DC-08CF-496A-8A9C-07DF8FC257C0}|DiccionarioSimple\\DiccionarioSimple.vbproj|c:\\users\\user\\onedrive\\desktop\\dicccionario de se\u00F1as\\diccionario-de-se-as\\diccionariosimple\\diccionariosimple\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5173B0DC-08CF-496A-8A9C-07DF8FC257C0}|DiccionarioSimple\\DiccionarioSimple.vbproj|solutionrelative:diccionariosimple\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{783185CB-C374-474C-99A6-2AC94AFB3964}|DiccionarioSe\u00F1as.Tests\\DiccionarioSe\u00F1as.Tests.vbproj|c:\\users\\user\\onedrive\\desktop\\dicccionario de se\u00F1as\\diccionario-de-se-as\\diccionariosimple\\diccionariose\u00F1as.tests\\test1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{783185CB-C374-474C-99A6-2AC94AFB3964}|DiccionarioSe\u00F1as.Tests\\DiccionarioSe\u00F1as.Tests.vbproj|solutionrelative:diccionariose\u00F1as.tests\\test1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5173B0DC-08CF-496A-8A9C-07DF8FC257C0}|DiccionarioSimple\\DiccionarioSimple.vbproj|c:\\users\\user\\onedrive\\desktop\\dicccionario de se\u00F1as\\diccionario-de-se-as\\diccionariosimple\\diccionariosimple\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
       "RelativeMoniker": "D:0:0:{5173B0DC-08CF-496A-8A9C-07DF8FC257C0}|DiccionarioSimple\\DiccionarioSimple.vbproj|solutionrelative:diccionariosimple\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5173B0DC-08CF-496A-8A9C-07DF8FC257C0}|DiccionarioSimple\\DiccionarioSimple.vbproj|c:\\users\\usuario\\source\\repos\\diccionario de se\u00F1as\\diccionariosimple\\diccionariosimple\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "AbsoluteMoniker": "D:0:0:{5173B0DC-08CF-496A-8A9C-07DF8FC257C0}|DiccionarioSimple\\DiccionarioSimple.vbproj|c:\\users\\user\\onedrive\\desktop\\dicccionario de se\u00F1as\\diccionario-de-se-as\\diccionariosimple\\diccionariosimple\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
       "RelativeMoniker": "D:0:0:{5173B0DC-08CF-496A-8A9C-07DF8FC257C0}|DiccionarioSimple\\DiccionarioSimple.vbproj|solutionrelative:diccionariosimple\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5173B0DC-08CF-496A-8A9C-07DF8FC257C0}|DiccionarioSimple\\DiccionarioSimple.vbproj|c:\\users\\usuario\\source\\repos\\diccionario de se\u00F1as\\diccionariosimple\\diccionariosimple\\form5.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{5173B0DC-08CF-496A-8A9C-07DF8FC257C0}|DiccionarioSimple\\DiccionarioSimple.vbproj|solutionrelative:diccionariosimple\\form5.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5173B0DC-08CF-496A-8A9C-07DF8FC257C0}|DiccionarioSimple\\DiccionarioSimple.vbproj|c:\\users\\usuario\\source\\repos\\diccionario de se\u00F1as\\diccionariosimple\\diccionariosimple\\form4.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "AbsoluteMoniker": "D:0:0:{5173B0DC-08CF-496A-8A9C-07DF8FC257C0}|DiccionarioSimple\\DiccionarioSimple.vbproj|c:\\users\\user\\onedrive\\desktop\\dicccionario de se\u00F1as\\diccionario-de-se-as\\diccionariosimple\\diccionariosimple\\form4.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
       "RelativeMoniker": "D:0:0:{5173B0DC-08CF-496A-8A9C-07DF8FC257C0}|DiccionarioSimple\\DiccionarioSimple.vbproj|solutionrelative:diccionariosimple\\form4.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5173B0DC-08CF-496A-8A9C-07DF8FC257C0}|DiccionarioSimple\\DiccionarioSimple.vbproj|c:\\users\\usuario\\source\\repos\\diccionario de se\u00F1as\\diccionariosimple\\diccionariosimple\\form4.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "AbsoluteMoniker": "D:0:0:{5173B0DC-08CF-496A-8A9C-07DF8FC257C0}|DiccionarioSimple\\DiccionarioSimple.vbproj|c:\\users\\user\\onedrive\\desktop\\dicccionario de se\u00F1as\\diccionario-de-se-as\\diccionariosimple\\diccionariosimple\\form5.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5173B0DC-08CF-496A-8A9C-07DF8FC257C0}|DiccionarioSimple\\DiccionarioSimple.vbproj|solutionrelative:diccionariosimple\\form5.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5173B0DC-08CF-496A-8A9C-07DF8FC257C0}|DiccionarioSimple\\DiccionarioSimple.vbproj|c:\\users\\user\\onedrive\\desktop\\dicccionario de se\u00F1as\\diccionario-de-se-as\\diccionariosimple\\diccionariosimple\\form3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5173B0DC-08CF-496A-8A9C-07DF8FC257C0}|DiccionarioSimple\\DiccionarioSimple.vbproj|solutionrelative:diccionariosimple\\form3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5173B0DC-08CF-496A-8A9C-07DF8FC257C0}|DiccionarioSimple\\DiccionarioSimple.vbproj|c:\\users\\user\\onedrive\\desktop\\dicccionario de se\u00F1as\\diccionario-de-se-as\\diccionariosimple\\diccionariosimple\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5173B0DC-08CF-496A-8A9C-07DF8FC257C0}|DiccionarioSimple\\DiccionarioSimple.vbproj|solutionrelative:diccionariosimple\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5173B0DC-08CF-496A-8A9C-07DF8FC257C0}|DiccionarioSimple\\DiccionarioSimple.vbproj|c:\\users\\user\\onedrive\\desktop\\dicccionario de se\u00F1as\\diccionario-de-se-as\\diccionariosimple\\diccionariosimple\\form3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5173B0DC-08CF-496A-8A9C-07DF8FC257C0}|DiccionarioSimple\\DiccionarioSimple.vbproj|solutionrelative:diccionariosimple\\form3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5173B0DC-08CF-496A-8A9C-07DF8FC257C0}|DiccionarioSimple\\DiccionarioSimple.vbproj|c:\\users\\user\\onedrive\\desktop\\dicccionario de se\u00F1as\\diccionario-de-se-as\\diccionariosimple\\diccionariosimple\\form4.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
       "RelativeMoniker": "D:0:0:{5173B0DC-08CF-496A-8A9C-07DF8FC257C0}|DiccionarioSimple\\DiccionarioSimple.vbproj|solutionrelative:diccionariosimple\\form4.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5173B0DC-08CF-496A-8A9C-07DF8FC257C0}|DiccionarioSimple\\DiccionarioSimple.vbproj|c:\\users\\user\\onedrive\\desktop\\dicccionario de se\u00F1as\\diccionario-de-se-as\\diccionariosimple\\diccionariosimple\\diccionariosimple.vbproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{5173B0DC-08CF-496A-8A9C-07DF8FC257C0}|DiccionarioSimple\\DiccionarioSimple.vbproj|solutionrelative:diccionariosimple\\diccionariosimple.vbproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5173B0DC-08CF-496A-8A9C-07DF8FC257C0}|DiccionarioSimple\\DiccionarioSimple.vbproj|c:\\users\\user\\onedrive\\desktop\\dicccionario de se\u00F1as\\diccionario-de-se-as\\diccionariosimple\\diccionariosimple\\my project\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{5173B0DC-08CF-496A-8A9C-07DF8FC257C0}|DiccionarioSimple\\DiccionarioSimple.vbproj|solutionrelative:diccionariosimple\\my project\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,29 +58,15 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Form1.vb",
-              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Diccionario de se\u00F1as\\DiccionarioSimple\\DiccionarioSimple\\Form1.vb",
-              "RelativeDocumentMoniker": "DiccionarioSimple\\Form1.vb",
-              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Diccionario de se\u00F1as\\DiccionarioSimple\\DiccionarioSimple\\Form1.vb",
-              "RelativeToolTip": "DiccionarioSimple\\Form1.vb",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2024-11-01T12:29:32.061Z",
-              "IsPinned": true,
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Form1.vb [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Diccionario de se\u00F1as\\DiccionarioSimple\\DiccionarioSimple\\Form1.vb",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Dicccionario de se\u00F1as\\diccionario-de-se-as\\DiccionarioSimple\\DiccionarioSimple\\Form1.vb",
               "RelativeDocumentMoniker": "DiccionarioSimple\\Form1.vb",
-              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Diccionario de se\u00F1as\\DiccionarioSimple\\DiccionarioSimple\\Form1.vb [Dise\u00F1o]",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Dicccionario de se\u00F1as\\diccionario-de-se-as\\DiccionarioSimple\\DiccionarioSimple\\Form1.vb [Dise\u00F1o]",
               "RelativeToolTip": "DiccionarioSimple\\Form1.vb [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2024-11-05T18:12:43.943Z",
@@ -61,47 +75,152 @@
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Test1.vb",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Dicccionario de se\u00F1as\\diccionario-de-se-as\\DiccionarioSimple\\DiccionarioSe\u00F1as.Tests\\Test1.vb",
+              "RelativeDocumentMoniker": "DiccionarioSe\u00F1as.Tests\\Test1.vb",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Dicccionario de se\u00F1as\\diccionario-de-se-as\\DiccionarioSimple\\DiccionarioSe\u00F1as.Tests\\Test1.vb",
+              "RelativeToolTip": "DiccionarioSe\u00F1as.Tests\\Test1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-18T15:16:23.847Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Dicccionario de se\u00F1as\\diccionario-de-se-as\\DiccionarioSimple\\DiccionarioSimple\\Form1.vb",
+              "RelativeDocumentMoniker": "DiccionarioSimple\\Form1.vb",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Dicccionario de se\u00F1as\\diccionario-de-se-as\\DiccionarioSimple\\DiccionarioSimple\\Form1.vb",
+              "RelativeToolTip": "DiccionarioSimple\\Form1.vb",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwAwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-11-01T12:29:32.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form2.vb",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Dicccionario de se\u00F1as\\diccionario-de-se-as\\DiccionarioSimple\\DiccionarioSimple\\Form2.vb",
+              "RelativeDocumentMoniker": "DiccionarioSimple\\Form2.vb",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Dicccionario de se\u00F1as\\diccionario-de-se-as\\DiccionarioSimple\\DiccionarioSimple\\Form2.vb",
+              "RelativeToolTip": "DiccionarioSimple\\Form2.vb",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAFAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-18T14:42:00.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form2.vb [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Dicccionario de se\u00F1as\\diccionario-de-se-as\\DiccionarioSimple\\DiccionarioSimple\\Form2.vb",
+              "RelativeDocumentMoniker": "DiccionarioSimple\\Form2.vb",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Dicccionario de se\u00F1as\\diccionario-de-se-as\\DiccionarioSimple\\DiccionarioSimple\\Form2.vb [Dise\u00F1o]",
+              "RelativeToolTip": "DiccionarioSimple\\Form2.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-18T14:41:57.743Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form3.vb",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Dicccionario de se\u00F1as\\diccionario-de-se-as\\DiccionarioSimple\\DiccionarioSimple\\Form3.vb",
+              "RelativeDocumentMoniker": "DiccionarioSimple\\Form3.vb",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Dicccionario de se\u00F1as\\diccionario-de-se-as\\DiccionarioSimple\\DiccionarioSimple\\Form3.vb",
+              "RelativeToolTip": "DiccionarioSimple\\Form3.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-18T14:41:12.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form3.vb [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Dicccionario de se\u00F1as\\diccionario-de-se-as\\DiccionarioSimple\\DiccionarioSimple\\Form3.vb",
+              "RelativeDocumentMoniker": "DiccionarioSimple\\Form3.vb",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Dicccionario de se\u00F1as\\diccionario-de-se-as\\DiccionarioSimple\\DiccionarioSimple\\Form3.vb [Dise\u00F1o]",
+              "RelativeToolTip": "DiccionarioSimple\\Form3.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-18T14:41:08.804Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Resources.resx",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Dicccionario de se\u00F1as\\diccionario-de-se-as\\DiccionarioSimple\\DiccionarioSimple\\My Project\\Resources.resx",
+              "RelativeDocumentMoniker": "DiccionarioSimple\\My Project\\Resources.resx",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Dicccionario de se\u00F1as\\diccionario-de-se-as\\DiccionarioSimple\\DiccionarioSimple\\My Project\\Resources.resx",
+              "RelativeToolTip": "DiccionarioSimple\\My Project\\Resources.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-18T14:06:54.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DiccionarioSimple",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Dicccionario de se\u00F1as\\diccionario-de-se-as\\DiccionarioSimple\\DiccionarioSimple\\DiccionarioSimple.vbproj",
+              "RelativeDocumentMoniker": "DiccionarioSimple\\DiccionarioSimple.vbproj",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Dicccionario de se\u00F1as\\diccionario-de-se-as\\DiccionarioSimple\\DiccionarioSimple\\DiccionarioSimple.vbproj",
+              "RelativeToolTip": "DiccionarioSimple\\DiccionarioSimple.vbproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003380|",
+              "WhenOpened": "2025-11-18T14:05:42.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "Form5.vb",
-              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Diccionario de se\u00F1as\\DiccionarioSimple\\DiccionarioSimple\\Form5.vb",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Dicccionario de se\u00F1as\\diccionario-de-se-as\\DiccionarioSimple\\DiccionarioSimple\\Form5.vb",
               "RelativeDocumentMoniker": "DiccionarioSimple\\Form5.vb",
-              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Diccionario de se\u00F1as\\DiccionarioSimple\\DiccionarioSimple\\Form5.vb",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Dicccionario de se\u00F1as\\diccionario-de-se-as\\DiccionarioSimple\\DiccionarioSimple\\Form5.vb",
               "RelativeToolTip": "DiccionarioSimple\\Form5.vb",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAABoAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2025-10-20T15:41:25.489Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Form4.vb",
-              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Diccionario de se\u00F1as\\DiccionarioSimple\\DiccionarioSimple\\Form4.vb",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Dicccionario de se\u00F1as\\diccionario-de-se-as\\DiccionarioSimple\\DiccionarioSimple\\Form4.vb",
               "RelativeDocumentMoniker": "DiccionarioSimple\\Form4.vb",
-              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Diccionario de se\u00F1as\\DiccionarioSimple\\DiccionarioSimple\\Form4.vb",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Dicccionario de se\u00F1as\\diccionario-de-se-as\\DiccionarioSimple\\DiccionarioSimple\\Form4.vb",
               "RelativeToolTip": "DiccionarioSimple\\Form4.vb",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABsAAAAAAAAAA==",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAAAFgAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2025-10-20T15:42:29.158Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 9,
               "Title": "Form4.vb [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Diccionario de se\u00F1as\\DiccionarioSimple\\DiccionarioSimple\\Form4.vb",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Dicccionario de se\u00F1as\\diccionario-de-se-as\\DiccionarioSimple\\DiccionarioSimple\\Form4.vb",
               "RelativeDocumentMoniker": "DiccionarioSimple\\Form4.vb",
-              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Diccionario de se\u00F1as\\DiccionarioSimple\\DiccionarioSimple\\Form4.vb [Dise\u00F1o]",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Dicccionario de se\u00F1as\\diccionario-de-se-as\\DiccionarioSimple\\DiccionarioSimple\\Form4.vb [Dise\u00F1o]",
               "RelativeToolTip": "DiccionarioSimple\\Form4.vb [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2025-10-20T15:42:27.806Z",
               "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
             }
           ]
         }

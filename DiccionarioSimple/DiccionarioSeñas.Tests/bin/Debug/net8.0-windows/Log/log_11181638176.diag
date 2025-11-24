@@ -1,0 +1,16 @@
+2025-11-18T16:03:38.2003674+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Version: 1.4.3+c252b64ad913ea9411fc5d17bfd5580d2d061497
+2025-11-18T16:03:38.2568936+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging mode: asynchronous
+2025-11-18T16:03:38.2624021+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging level: Information
+2025-11-18T16:03:38.2624209+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION CreateBuilderAsync entry time: 16:03:38.086
+2025-11-18T16:03:38.2685400+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION PID: 11840
+2025-11-18T16:03:38.2689666+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime information: win-x64 - .NET 8.0.16
+2025-11-18T16:03:38.2690028+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime location: C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.16\System.Private.CoreLib.dll
+2025-11-18T16:03:38.2690364+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION IsDynamicCodeSupported: True
+2025-11-18T16:03:38.2690548+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Test module: C:\Users\User\OneDrive\Desktop\Dicccionario de señas\diccionario-de-se-as\DiccionarioSimple\DiccionarioSeñas.Tests\bin\Debug\net8.0-windows\DiccionarioSeñas.Tests.dll
+2025-11-18T16:03:38.2697101+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Command line arguments: '--server --diagnostic --diagnostic-verbosity Information --diagnostic-output-directory C:\Users\User\OneDrive\Desktop\Dicccionario de señas\diccionario-de-se-as\DiccionarioSimple\DiccionarioSeñas.Tests\bin\Debug\net8.0-windows\Log --results-directory C:\Users\User\OneDrive\Desktop\Dicccionario de señas\diccionario-de-se-as\DiccionarioSimple\TestResults --client-port 56711'
+2025-11-18T16:03:38.2763603+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION TESTINGPLATFORM_DEFAULT_HANG_TIMEOUT: ''
+2025-11-18T16:03:38.4146265+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting RegisterEnvironmentVariablesConfigurationSource: 'True'
+2025-11-18T16:03:38.4278195+00:00 Microsoft.Testing.Platform.Configurations.JsonConfigurationSource+JsonConfigurationProvider INFORMATION Config file 'C:\Users\User\OneDrive\Desktop\Dicccionario de señas\diccionario-de-se-as\DiccionarioSimple\DiccionarioSeñas.Tests\bin\Debug\net8.0-windows\DiccionarioSeñas.Tests.testconfig.json' not found.
+2025-11-18T16:03:38.4362646+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting PlatformExitProcessOnUnhandledException: 'False', config file: False environment variable:  VSTest mode: False
+2025-11-18T16:03:39.2038179+00:00 Microsoft.Testing.Platform.Requests.TestHostTestFrameworkInvoker INFORMATION Test framework UID: 'MSTestExtension' Version: '3.6.4' DisplayName: 'MSTest' Description: 'MSTest Framework for Microsoft Testing Platform'
+2025-11-18T16:03:39.2612134+00:00 Microsoft.Testing.Extensions.VSTestBridge.ObjectModel.MessageLoggerAdapter WARNING Microsoft.Testing.Platform no admite el atributo "MaxCpuCount" de Runsettings y se omitirá

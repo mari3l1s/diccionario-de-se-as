@@ -1,19 +1,19 @@
 ﻿Public Class Form2
     Private diccionario As New Dictionary(Of String, (String, String)) From {
-           {"familia", ("Familia", "C:\Users\Usuario\source\repos\Diccionario de señas\lenguaje de señas\familia\familia2.png")},
-           {"abuelo", ("Abuelo", "C:\Users\Usuario\source\repos\Diccionario de señas\lenguaje de señas\familia\abuelo.png")},
-        {"amigo", ("Amigo", "C:\Users\Usuario\source\repos\Diccionario de señas\lenguaje de señas\familia\amigo.png")},
-        {"bebé", ("bebé", "C:\Users\Usuario\source\repos\Diccionario de señas\lenguaje de señas\familia\bebe.png")},
-        {"hermano", ("hermano", "C:\Users\Usuario\source\repos\Diccionario de señas\lenguaje de señas\familia\hermano.png")},
-        {"mamá", ("mamá", "C:\Users\Usuario\source\repos\Diccionario de señas\lenguaje de señas\familia\mama.png")},
-        {"niña", ("niña", "C:\Users\Usuario\source\repos\Diccionario de señas\lenguaje de señas\familia\nina.png")},
-        {"niño", ("niño", "C:\Users\Usuario\source\repos\Diccionario de señas\lenguaje de señas\familia\nino.png")},
-        {"papá", ("papá", "C:\Users\Usuario\source\repos\Diccionario de señas\lenguaje de señas\familia\papa.png")},
-        {"persona", ("persona", "C:\Users\Usuario\source\repos\Diccionario de señas\lenguaje de señas\familia\persona.png")},
-        {"primo", ("primo", "C:\Users\Usuario\source\repos\Diccionario de señas\lenguaje de señas\familia\primo.png")},
-        {"tio", ("tio", "C:\Users\Usuario\source\repos\Diccionario de señas\lenguaje de señas\familia\tio.png")},
-        {"ciego", ("ciego", "C:\Users\Usuario\source\repos\Diccionario de señas\lenguaje de señas\familia\ciego.png")},
-        {"sordo", ("sordo", "C:\Users\Usuario\source\repos\Diccionario de señas\lenguaje de señas\familia\sordo.png")}
+           {"familia", ("Familia", ".\lenguaje_de_señas\familia\familia2.png")},
+           {"abuelo", ("Abuelo", ".\lenguaje_de_señas\familia\abuelo.png")},
+        {"amigo", ("Amigo", ".\lenguaje_de_señas\familia\amigo.png")},
+        {"bebé", ("bebé", ".\lenguaje_de_señas\familia\bebe.png")},
+        {"hermano", ("hermano", ".\lenguaje_de_señas\familia\hermano.png")},
+        {"mamá", ("mamá", ".\lenguaje_de_señas\familia\mama.png")},
+        {"niña", ("niña", ".\lenguaje_de_señas\familia\nina.png")},
+        {"niño", ("niño", ".\lenguaje_de_señas\familia\nino.png")},
+        {"papá", ("papá", ".\lenguaje_de_señas\familia\papa.png")},
+        {"persona", ("persona", ".\lenguaje_de_señas\familia\persona.png")},
+        {"primo", ("primo", ".\lenguaje_de_señas\familia\primo.png")},
+        {"tio", ("tio", ".\lenguaje_de_señas\familia\tio.png")},
+        {"ciego", ("ciego", ".\lenguaje_de_señas\familia\ciego.png")},
+        {"sordo", ("sordo", ".\lenguaje_de_señas\familia\sordo.png")}
            }
 
     Private Sub Form2_Load(sender As Object, e As EventArgs) Handles MyBase.Load
